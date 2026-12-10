@@ -1,0 +1,18 @@
+Message de l'API : {"message":"Bonjour de Hiba - version 2"}
+Image deployee   : hibaazhar/fastapi-app:3b74037
+Pods :
+fastapi-deployment-5f559bb795-jh6zh   Running
+fastapi-deployment-5f559bb795-v5scp   Running
+Historique des revisions :
+deployment.apps/fastapi-deployment 
+REVISION  CHANGE-CAUSE
+2         <none>
+4         <none>
+6         <none>
+8         <none>
+10        <none>
+12        <none>
+14        <none>
+15        <none>
+16        <none>
+

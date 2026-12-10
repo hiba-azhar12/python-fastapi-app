@@ -1,0 +1,20 @@
+NAME                                  READY   STATUS              RESTARTS   AGE
+fastapi-deployment-84566fcb4-m89kp    1/1     Running             0          4m54s
+fastapi-deployment-84566fcb4-rdb4q    1/1     Running             0          6m7s
+fastapi-deployment-85548b777d-nb6k6   0/1     ContainerCreating   0          17s
+deployment.apps/fastapi-deployment 
+REVISION  CHANGE-CAUSE
+22        <none>
+24        <none>
+26        <none>
+28        <none>
+30        <none>
+34        <none>
+36        <none>
+38        <none>
+40        <none>
+42        <none>
+44        <none>
+45        <none>
+
+Application toujours disponible : HTTP 200

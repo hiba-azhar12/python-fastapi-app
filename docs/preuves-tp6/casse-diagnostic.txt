@@ -1,0 +1,5 @@
+NAME                                  READY   STATUS    RESTARTS   AGE
+fastapi-deployment-586fc6cf9b-86mtj   1/1     Running   0          5m58s
+fastapi-deployment-85548b777d-bvfcr   0/1     Running   0          7s
+fastapi-deployment-85548b777d-kh7cr   1/1     Running   0          16s
+Application toujours disponible : HTTP 200

@@ -1,0 +1,3 @@
+success	Build & Push Image Docker
+success	Terraform – Infrastructure as Code
+success	Kubernetes – Déploiement & Suivi

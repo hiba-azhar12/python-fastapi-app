@@ -1,0 +1,10 @@
+CI :
+failure	Lint & Test (Python)
+success	Validation des manifestes K8s
+success	Terraform validate
+skipped	Docker build (no push)
+CD :
+skipped	Terraform – Infrastructure as Code
+skipped	Build & Push Image Docker
+skipped	Kubernetes – Déploiement & Suivi
+Message en ligne : {"message":"Bonjour de Hiba - version 2"}

@@ -1,0 +1,13 @@
+apiVersion: v1
+data:
+  APP_NAME: api-hiba
+  ENVIRONMENT: production
+immutable: false
+kind: ConfigMap
+metadata:
+  creationTimestamp: "2026-12-10T14:49:33Z"
+  name: fastapi-config
+  namespace: azhar-hiba-dev
+  resourceVersion: "7354738466"
+  uid: 0284d2e8-4f58-4630-86bc-b432e71b9928
+openapi.json : {"openapi":"3.1.0","info":{"title":"api-hiba","version":"0.1.0"},"paths":{"/":{"get":{"summary":"Root","operationId":"root__get","responses":{"200":{"description":"Successful Response","content":{"app

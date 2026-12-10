@@ -1,0 +1,23 @@
+NAME                                        READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/fastapi-deployment          2/2     2            2           73s
+deployment.apps/workspace6bb79d7c780b41d2   1/1     1            1           30m
+
+NAME                                             READY   STATUS    RESTARTS   AGE
+pod/fastapi-deployment-74d6786cc9-hflkp          1/1     Running   0          73s
+pod/fastapi-deployment-74d6786cc9-x5h24          1/1     Running   0          30s
+pod/workspace6bb79d7c780b41d2-75674767c5-4k2gw   2/2     Running   0          27m
+
+NAME                                        TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)    AGE
+service/fastapi-service                     ClusterIP   172.30.118.79    <none>        80/TCP     73s
+service/workspace6bb79d7c780b41d2-service   ClusterIP   172.30.145.185   <none>        4444/TCP   30m
+INFO:     10.131.4.2:33064 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:33066 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:33068 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33164 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:47170 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:47172 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:47186 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:32968 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:32980 - "GET /docs HTTP/1.1" 200 OK
+INFO:     10.131.4.2:32992 - "GET /docs HTTP/1.1" 200 OK
+{"message":"the server is now active"}

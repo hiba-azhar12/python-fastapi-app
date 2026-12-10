@@ -1,0 +1,2 @@
+Terraform – Infrastructure as Code	Planifier les changements (Plan)	2026-12-10T15:19:47.2258953Z ^[[1m  # kubernetes_config_map.app_config^[[0m will be updated in-place
+Terraform – Infrastructure as Code	Planifier les changements (Plan)	2026-12-10T15:19:47.2262746Z ^[[1mPlan:^[[0m 0 to add, 1 to change, 0 to destroy.

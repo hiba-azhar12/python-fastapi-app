@@ -1,0 +1,1 @@
+Kubernetes – Déploiement & Suivi	Suivre l'état du déploiement (Rollout Status)	2026-12-10T14:54:22.2787318Z deployment "fastapi-deployment" successfully rolled out

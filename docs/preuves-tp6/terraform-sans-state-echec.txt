@@ -1,0 +1,3 @@
+Terraform – Infrastructure as Code	Appliquer l'infrastructure (Apply)	2026-12-10T14:47:24.1921402Z ^[[31m│^[[0m ^[[0m^[[1m^[[31mError: ^[[0m^[[0m^[[1mconfigmaps "fastapi-config" already exists^[[0m
+Terraform – Infrastructure as Code	Appliquer l'infrastructure (Apply)	2026-12-10T14:47:24.2006684Z ##[error]Terraform exited with code 1.
+Terraform – Infrastructure as Code	Appliquer l'infrastructure (Apply)	2026-12-10T14:47:24.2048801Z ##[error]Process completed with exit code 1.

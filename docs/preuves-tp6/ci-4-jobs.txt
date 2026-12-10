@@ -1,0 +1,4 @@
+success	Terraform validate
+success	Validation des manifestes K8s
+success	Lint & Test (Python)
+success	Docker build (no push)

@@ -1,0 +1,12 @@
+apiVersion: v1
+data:
+  APP_NAME: fastapi-starter
+  ENVIRONMENT: production
+immutable: false
+kind: ConfigMap
+metadata:
+  creationTimestamp: "2026-12-10T14:46:22Z"
+  name: fastapi-config
+  namespace: azhar-hiba-dev
+  resourceVersion: "7354613236"
+  uid: 400d4483-e925-4427-ba9e-4458e6100abd

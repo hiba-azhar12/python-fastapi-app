@@ -1,0 +1,4 @@
+Tags Docker Hub :
+  latest
+  f2d6e0f
+SHA court du commit : f2d6e0f

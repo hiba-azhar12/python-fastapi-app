@@ -1,0 +1,11 @@
+success	Build & Push Image Docker
+success	Terraform – Infrastructure as Code
+failure	Kubernetes – Déploiement & Suivi
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	﻿2026-12-10T21:32:35.3154859Z ##[group]Run kubectl rollout undo deployment/fastapi-deployment -n "$NAMESPACE"
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	2026-12-10T21:32:35.3155426Z ^[[36;1mkubectl rollout undo deployment/fastapi-deployment -n "$NAMESPACE"^[[0m
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	2026-12-10T21:32:35.3171164Z shell: /usr/bin/bash -e {0}
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	2026-12-10T21:32:35.3171567Z env:
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	2026-12-10T21:32:35.3171920Z   NAMESPACE: azhar-hiba-dev
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	2026-12-10T21:32:35.3172226Z ##[endgroup]
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	2026-12-10T21:32:35.7141041Z Warning: resource deployments/fastapi-deployment was previously managed with 'kubectl apply'. Rolling back will not update the kubectl.kubernetes.io/last-applied-configuration annotation, which may cause unexpected behavior on future 'kubectl apply' operations. Consider using 'kubectl apply' with your previous configuration file instead.
+Kubernetes – Déploiement & Suivi	Retour arrière automatique en cas d'échec	2026-12-10T21:32:36.3805459Z deployment.apps/fastapi-deployment rolled back

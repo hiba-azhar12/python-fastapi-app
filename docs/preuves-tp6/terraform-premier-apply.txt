@@ -1,0 +1,2 @@
+Terraform – Infrastructure as Code	Appliquer l'infrastructure (Apply)	2026-12-10T14:46:22.6726676Z ^[[0m^[[1mkubernetes_config_map.app_config: Creation complete after 1s [id=azhar-hiba-dev/fastapi-config]^[[0m
+Terraform – Infrastructure as Code	Appliquer l'infrastructure (Apply)	2026-12-10T14:46:22.6763007Z Apply complete! Resources: 1 added, 0 changed, 0 destroyed.
