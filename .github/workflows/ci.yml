@@ -30,7 +30,7 @@ jobs:
           flake8 . --count --exit-zero --max-line-length=120 --statistics
       - name: Run tests
         run: |
-          if ls tests test_*.py *_test.py >/dev/null 2>&1; then
+          if [ -d tests ] || [ -n "$(ls test_*.py *_test.py 2>/dev/null)" ]; then
             pytest -v
           else
             echo "No tests found, skipping"
